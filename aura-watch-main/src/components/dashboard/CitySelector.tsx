@@ -1,10 +1,7 @@
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 
 const cities = [
-  { id: "delhi", name: "Delhi NCR", lat: 28.6139, lng: 77.209 },
-  { id: "mumbai", name: "Mumbai", lat: 19.076, lng: 72.8777 },
-  { id: "pune", name: "Pune", lat: 18.5204, lng: 73.8567 },
-  { id: "nagpur", name: "Nagpur", lat: 21.1458, lng: 79.0882 },
+  { id: "delhi", name: "Delhi NCR", lat: 28.6139, lng: 77.209 }
 ];
 
 interface CitySelectorProps {

@@ -5,7 +5,8 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import Index from "./pages/Index.tsx";
 import NotFound from "./pages/NotFound.tsx";
-
+import DelhiNCRWards from "./components/Delhincrwards.tsx";
+import WardsMap from "./components/wardsMap";
 const queryClient = new QueryClient();
 
 const App = () => (
@@ -16,6 +17,8 @@ const App = () => (
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Index />} />
+           <Route path="/delhi-ncr" element={<DelhiNCRWards />} />
+           <Route path="/wards-map" element={<WardsMap />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
